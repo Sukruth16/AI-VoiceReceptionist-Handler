@@ -1,0 +1,27 @@
+# Environment variables — never commit secrets
+.env
+
+# Google credentials and tokens — never commit these
+credentials.json
+token.json
+token_sheets.json
+
+# Metrics data (runtime generated)
+metrics.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Virtual environment
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
