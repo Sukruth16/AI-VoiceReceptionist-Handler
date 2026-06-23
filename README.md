@@ -1,4 +1,4 @@
-# Korvo Booking Handler
+# AI Voice Receptionist Handler
 
 A FastAPI backend that receives post-call webhooks from the Trillet AI voice platform and automatically processes confirmed appointments — creating Google Calendar events, logging to Google Sheets, sending SMS confirmations, and tracking booking metrics.
 
